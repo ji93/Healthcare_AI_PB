@@ -297,10 +297,10 @@ Answer only 'yes' or 'no'. """},
     
     try:
         response = Generation.call(
-            model="qwen-plus",
+            model="qwen-plus", # or "deepseek-v3.2" (note: on Alibaba Cloud Bailian/Model Studio, deepseek-v3.2 has now been replaced by v4.1 flash)
             messages=messages,
             result_format='message',
-            temperature=0.1,
+            temperature=0,
             api_key=api_key
         )
         
